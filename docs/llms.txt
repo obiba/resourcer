@@ -52,6 +52,8 @@ will be accessed at runtime.
   Interface and ‘MariaDB’ Driver
 - [RPostgres](https://cran.r-project.org/package=RPostgres): ‘Rcpp’
   Interface to ‘PostgreSQL’
+- [duckdb](https://cran.r-project.org/package=duckdb): DBI Package for
+  the DuckDB Database Management System
 - [sparklyr](https://cran.r-project.org/package=sparklyr): R Interface
   to Apache Spark
 - [RPresto](https://github.com/prestodb/RPresto): DBI Connector to
@@ -153,6 +155,9 @@ populated. The currently supported SQL database connectors are:
 - `mariadb` MariaDB connector,
 - `mysql` MySQL connector,
 - `postgres` or `postgresql` Postgres connector,
+- `duckdb` [DuckDB](https://duckdb.org/) connector, read-only access to
+  a local database file: `duckdb:///path/to/file.duckdb/table` (table is
+  optional, for a general database connection),
 - `presto`, `presto+http` or `presto+https`
   [Presto](https://prestodb.io/) connector,
 - `spark`, `spark+http` or `spark+https`
@@ -348,6 +353,8 @@ underscores (`_`)).
   : Command resource client
 - [`DBIResourceConnector`](https://www.obiba.org/resourcer/reference/DBIResourceConnector.md)
   : DBI resource connector
+- [`DuckDBResourceConnector`](https://www.obiba.org/resourcer/reference/DuckDBResourceConnector.md)
+  : DuckDB DBI resource connector
 - [`FileResourceClient`](https://www.obiba.org/resourcer/reference/FileResourceClient.md)
   : File resource client
 - [`FileResourceGetter`](https://www.obiba.org/resourcer/reference/FileResourceGetter.md)

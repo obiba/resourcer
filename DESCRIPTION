@@ -43,4 +43,4 @@ URL: https://www.obiba.org/resourcer/
 BugReports: https://github.com/obiba/resourcer/issues
 VignetteBuilder: knitr
 Encoding: UTF-8
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2

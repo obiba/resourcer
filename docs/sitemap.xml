@@ -7,6 +7,7 @@
 <url><loc>https://www.obiba.org/resourcer/index.html</loc></url>
 <url><loc>https://www.obiba.org/resourcer/reference/CommandResourceClient.html</loc></url>
 <url><loc>https://www.obiba.org/resourcer/reference/DBIResourceConnector.html</loc></url>
+<url><loc>https://www.obiba.org/resourcer/reference/DuckDBResourceConnector.html</loc></url>
 <url><loc>https://www.obiba.org/resourcer/reference/FileResourceClient.html</loc></url>
 <url><loc>https://www.obiba.org/resourcer/reference/FileResourceGetter.html</loc></url>
 <url><loc>https://www.obiba.org/resourcer/reference/GridFsFileResourceGetter.html</loc></url>

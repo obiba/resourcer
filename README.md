@@ -37,6 +37,7 @@ the kind of resource that will be accessed at runtime.
 * [DBI](https://cran.r-project.org/package=DBI): R Database Interface
 * [RMariaDB](https://cran.r-project.org/package=RMariaDB): Database Interface and 'MariaDB' Driver
 * [RPostgres](https://cran.r-project.org/package=RPostgres): 'Rcpp' Interface to 'PostgreSQL'
+* [duckdb](https://cran.r-project.org/package=duckdb): DBI Package for the DuckDB Database Management System
 * [sparklyr](https://cran.r-project.org/package=sparklyr): R Interface to Apache Spark
 * [RPresto](https://github.com/prestodb/RPresto): DBI Connector to Presto
 * [nodbi](https://cran.r-project.org/package=nodbi): 'NoSQL' Database Connector
@@ -108,6 +109,7 @@ registerResourceResolver(MyFileFormatResourceResolver$new())
 * `mariadb` MariaDB connector,
 * `mysql` MySQL connector,
 * `postgres` or `postgresql` Postgres connector,
+* `duckdb` [DuckDB](https://duckdb.org/) connector, read-only access to a local database file: `duckdb:///path/to/file.duckdb/table` (table is optional, for a general database connection),
 * `presto`, `presto+http` or `presto+https` [Presto](https://prestodb.io/) connector,
 * `spark`, `spark+http` or `spark+https` [Spark](https://spark.apache.org/) connector.
 
